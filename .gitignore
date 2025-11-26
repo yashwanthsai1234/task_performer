@@ -1,0 +1,80 @@
+# Environment variables
+.env
+*.env
+
+# API Keys and secrets
+*_api_key*
+secrets/
+
+# Cookies
+linear_cookies.json
+*.cookies.json
+
+# Outputs
+outputs/
+screenshots/
+*.png
+*.jpg
+*.jpeg
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.venv
+
+# UV package manager
+.uv/
+# uv.lock  # Keep lock file for reproducible builds!
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs
+*.log
+logs/
+
+# Playwright
+playwright/.auth/
+test-results/
+
+# Temporary
+tmp/
+temp/
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db

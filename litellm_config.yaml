@@ -1,0 +1,29 @@
+# LiteLLM Configuration
+# Gemini (primary) + GPT-4 (fallback)
+
+model_list:
+  # Primary: Gemini 2.0 Flash
+  - model_name: gemini-primary
+    litellm_params:
+      model: gemini/gemini-2.0-flash-exp
+      api_key: os.environ/GEMINI_API_KEY
+      timeout: 60
+      max_tokens: 8192
+
+  # Fallback: GPT-4o
+  - model_name: gpt-fallback
+    litellm_params:
+      model: gpt-4o
+      api_key: os.environ/OPENAI_API_KEY
+      timeout: 60
+      max_tokens: 4096
+
+# Router settings
+router_settings:
+  # Automatic fallback chain: Gemini → GPT-4
+  fallbacks:
+    - gemini-primary: ["gpt-fallback"]
+
+  # Retry settings
+  num_retries: 2
+  timeout: 60
